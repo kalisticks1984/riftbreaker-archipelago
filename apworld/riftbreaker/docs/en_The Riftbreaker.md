@@ -67,8 +67,8 @@ and every player needs the mod installed.
   - `ap_tracker`: progress on each kind of check, and how many are in logic.
   - `ap_research`
   - `ap_hub`: places a free Communications Hub for testing. Research only unlocks while you own one.
-- **Research speed:** research is near-instant. The game's "Research time factor" is set to 0.01, and costs are
-  unchanged.
+- **Research speed:** research is fast. Each project's research-data cost is cut to 1%, but you still pay its full
+  material cost.
 
 ## Client
 

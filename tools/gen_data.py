@@ -8,7 +8,6 @@ Outputs:
   <project>/mod/scripts/research/research_tree.rt                 } "hidden" flags cleared,
   <project>/mod/scripts/research/research_tree_survival.rt        } story-critical "locked" flags kept
   <project>/mod/logic/campaigns/open/open_campaign_main.logic     open campaign's automatic biome unlock chain cut
-  <project>/mod/scripts/difficulty/difficulties.difficulty        near-instant research
   <project>/mod/gui/archipelago_localizations.csv                 default "[AP]" labels (the client writes per seed)
   <project>/mod/lua/archipelago/ap_data.lua                       id tables for the mod
   <project>/apworld/riftbreaker/data.json                         everything the apworld needs
@@ -33,7 +32,9 @@ BIOMES = ["jungle", "desert", "acid", "magma", "ice", "metallic", "caverns", "sw
 SURVIVAL_MAPS = ["acid", "caverns", "desert", "ice", "jungle", "magma", "metallic", "swamp"]
 FILLERS = [("Carbonium Cache", "carbonium", 1500), ("Ironium Cache", "steel", 1500),
            ("Cobalt Cache", "cobalt", 400)]
-RESEARCH_TIME_FACTOR = "0.01"
+# Research "download" (research data, produced by Communications Hubs) is the cost that sets research time. Only it is
+# scaled; material costs stay vanilla. (The difficulty's reserach_science_factor scales every cost, materials included.)
+DOWNLOAD_FACTOR = 0.01
 LEVEL_RE = re.compile(r"^(.*?)_lvl_?(\d+)$")
 DISPLAY_LEVEL_RE = re.compile(r"\s*[-–—]?\s*(lvl\.?|level)\s*\d+\s*$", re.I)
 BIOME_CHAIN_EDGE = re.compile(r'^[ \t]*logic_or_2 "logic_wait_1"[ \t]*\r?\n', re.M)
@@ -193,6 +194,14 @@ def parse_tree(path, strings, keep_locked):
                     if t == "requirements":
                         node["requires"] = [r[len(PREFIX):] for r in values(toks, k + 1, be, "research_name")]
                     elif t == "research_costs":
+                        for c in range(k + 1, be):
+                            if toks[c][2] == "ResearchCost" and toks[c + 1][2] == "{":
+                                ce = match_brace(toks, c + 1)
+                                kv = {toks[x][2]: x + 1 for x in range(c + 2, ce) if toks[x + 1][2].startswith('"')}
+                                if "resource" in kv and "count" in kv and unq(toks[kv["resource"]][2]) == "download":
+                                    ct = toks[kv["count"]]
+                                    n_dl = max(1, round(int(unq(ct[2])) * DOWNLOAD_FACTOR)) if int(unq(ct[2])) else 0
+                                    edits.append((ct[0], ct[1], '"%d"' % n_dl))
                         node["costs"] = {r: int(c) for r, c in zip(values(toks, k + 1, be, "resource"),
                                                                    values(toks, k + 1, be, "count"))}
                     elif t == "research_awards":
@@ -333,15 +342,6 @@ def main(data_dir, project):
     ltext, n = BIOME_CHAIN_EDGE.subn("", ltext)
     assert n == 1, f"biome chain edge found {n} times"
     write(os.path.join(project, "mod", "logic", "campaigns", "open", "open_campaign_main.logic"), ltext)
-
-    # --- near-instant research on every difficulty (material costs unchanged)
-    dtext = open(os.path.join(data_dir, "scripts", "difficulty", "difficulties.difficulty"),
-                 encoding="utf-8", newline="").read()
-    dtext = re.sub(r'^[ \t]*reserach_science_factor[^\n]*\n', "", dtext, flags=re.M)
-    dtext, nd = re.subn(r'(DifficultyDef\s*\{[ \t]*\r?\n)',
-                        r'\1' + f'\treserach_science_factor\t"{RESEARCH_TIME_FACTOR}"\n', dtext)
-    assert nd >= 5, f"only {nd} difficulties found"
-    write(os.path.join(project, "mod", "scripts", "difficulty", "difficulties.difficulty"), dtext)
 
     # --- default "[AP]" labels for every randomized research in any mode (the client overwrites per seed)
     rows, seen = [LOC_HEADER], set()
