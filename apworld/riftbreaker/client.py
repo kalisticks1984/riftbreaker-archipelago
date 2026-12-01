@@ -35,6 +35,10 @@ SETTINGS_FILE = "riftbreaker_client.json"
 GAME_FOLDER = "Riftbreaker"
 GAME_EXE = os.path.join("bin", "riftbreaker_win_release.exe")
 MOD_FOLDER = "Archipelago"
+try:   # the mod refuses to run against a different release (it compares this with its own AP_MOD_VERSION)
+    WORLD_VERSION = json.loads(pkgutil.get_data(__package__, "archipelago.json"))["world_version"]
+except Exception:
+    WORLD_VERSION = "dev"
 LOCALIZATION_FILE = "gui/archipelago_localizations.csv"
 LEGACY_MOD_FILES = ["{6F1D2A5C-3B8E-4C7A-9E21-5A0B7C4D8E13}" + ext for ext in (".zip", ".crc", ".manifest")]
 LOC_HEADER = ";ENGLISH;POLISH;RUSSIAN;FRENCH;GERMAN;SPANISH;BRASILIAN;CHINESE_SP;JAPANESE;KOREAN"
@@ -475,7 +479,9 @@ class RiftbreakerContext(CommonContext):
             labels.append(lua_string(name if i.player == self.slot else f"{name} (from {sender})"))
         grants = ", ".join(f"{{ {g[0]}, {lua_string(g[1])}, {g[2]} }}" for g in self.el_state()["grants"])
         energy = lua_string(format_joules(self.el_value)) if self.el_value is not None else "nil"
+        self.beat = getattr(self, "beat", 0) + 1   # changes every tick, so the mod can tell the client is alive
         text = (f"return {{ session = {lua_string(self.session)}, connected = {'true' if connected else 'false'},\n"
+                f"  version = {lua_string(WORLD_VERSION)}, beat = {self.beat},\n"
                 f"  player = {lua_string(self.auth or '')}, mode = {lua_string(self.rb_slot.get('game_mode', 'open'))},\n"
                 f"  survival_map = {lua_string(self.rb_slot.get('survival_map', ''))},\n"
                 f"  energy_link = {'true' if self.rb_slot.get('energy_link') else 'false'}, energy = {energy},\n"

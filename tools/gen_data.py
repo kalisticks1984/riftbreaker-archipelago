@@ -32,9 +32,10 @@ BIOMES = ["jungle", "desert", "acid", "magma", "ice", "metallic", "caverns", "sw
 SURVIVAL_MAPS = ["acid", "caverns", "desert", "ice", "jungle", "magma", "metallic", "swamp"]
 FILLERS = [("Carbonium Cache", "carbonium", 1500), ("Ironium Cache", "steel", 1500),
            ("Cobalt Cache", "cobalt", 400)]
-# Research "download" (research data, produced by Communications Hubs) is the cost that sets research time. Only it is
-# scaled; material costs stay vanilla. (The difficulty's reserach_science_factor scales every cost, materials included.)
-DOWNLOAD_FACTOR = 0.01
+# Research time comes only from the "download" (research data) cost: the game pays material costs in full at once
+# (when affordable) and finishes a node when every cost is paid (decompiled ResearchSystem). Nodes that also cost
+# materials get download 0 = instant, materials vanilla. Download-only nodes (all of survival) keep vanilla download,
+# since 0 would make them free. Difficulty files are untouched (reserach_science_factor scales download only).
 LEVEL_RE = re.compile(r"^(.*?)_lvl_?(\d+)$")
 DISPLAY_LEVEL_RE = re.compile(r"\s*[-–—]?\s*(lvl\.?|level)\s*\d+\s*$", re.I)
 BIOME_CHAIN_EDGE = re.compile(r'^[ \t]*logic_or_2 "logic_wait_1"[ \t]*\r?\n', re.M)
@@ -194,14 +195,18 @@ def parse_tree(path, strings, keep_locked):
                     if t == "requirements":
                         node["requires"] = [r[len(PREFIX):] for r in values(toks, k + 1, be, "research_name")]
                     elif t == "research_costs":
+                        dl_tok, others = None, False
                         for c in range(k + 1, be):
                             if toks[c][2] == "ResearchCost" and toks[c + 1][2] == "{":
                                 ce = match_brace(toks, c + 1)
                                 kv = {toks[x][2]: x + 1 for x in range(c + 2, ce) if toks[x + 1][2].startswith('"')}
-                                if "resource" in kv and "count" in kv and unq(toks[kv["resource"]][2]) == "download":
-                                    ct = toks[kv["count"]]
-                                    n_dl = max(1, round(int(unq(ct[2])) * DOWNLOAD_FACTOR)) if int(unq(ct[2])) else 0
-                                    edits.append((ct[0], ct[1], '"%d"' % n_dl))
+                                if "resource" in kv and "count" in kv:
+                                    if unq(toks[kv["resource"]][2]) == "download":
+                                        dl_tok = toks[kv["count"]]
+                                    elif int(unq(toks[kv["count"]][2])):
+                                        others = True
+                        if dl_tok is not None and others:   # material-costing node: research data -> 0 = instant
+                            edits.append((dl_tok[0], dl_tok[1], '"0"'))
                         node["costs"] = {r: int(c) for r, c in zip(values(toks, k + 1, be, "resource"),
                                                                    values(toks, k + 1, be, "count"))}
                     elif t == "research_awards":

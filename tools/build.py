@@ -13,6 +13,7 @@ Why a folder: the game's local mod loader (Exor::ExternalContentUserMods, "ModsD
 "unknown" and game version "Unknown", which triggers the incompatible-mods popup. The local parser reads the keys
 author, homepage, version, game_version and tags (a comma-separated string) from any *.manifest file in the folder.
 """
+import json
 import os
 import re
 import shutil
@@ -28,7 +29,7 @@ DIST = os.path.join(PROJECT, "dist")
 CUSTOM_WORLDS = r"C:\ProgramData\Archipelago\custom_worlds"
 
 MOD_FOLDER = "Archipelago"   # must match client.MOD_FOLDER
-MOD_VERSION = "0.4.1"
+MOD_VERSION = "0.4.2"
 LEGACY_FILES = ["{6F1D2A5C-3B8E-4C7A-9E21-5A0B7C4D8E13}" + ext for ext in (".zip", ".crc", ".manifest")]
 FALLBACK_GAME_VERSION = "EXE: 1186 DATA: 847"
 
@@ -58,12 +59,16 @@ def manifest() -> str:
 
 def build_mod() -> str:
     """Builds dist/Archipelago/ and dist/Archipelago.zip; returns the zip path."""
+    world = json.load(open(os.path.join(APWORLD_SRC, "archipelago.json"), encoding="utf-8"))["world_version"]
+    assert world == MOD_VERSION, f"archipelago.json world_version {world} != MOD_VERSION {MOD_VERSION}"
     folder = os.path.join(DIST, MOD_FOLDER)
     if os.path.isdir(folder):
         shutil.rmtree(folder)
     shutil.copytree(MOD_SRC, folder)
     with open(os.path.join(folder, MOD_FOLDER + ".manifest"), "w", encoding="utf-8", newline="\n") as f:
         f.write(manifest())
+    with open(os.path.join(folder, "lua", "archipelago", "ap_version.lua"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(f'AP_MOD_VERSION = "{MOD_VERSION}"\n')
     out = os.path.join(DIST, MOD_FOLDER + ".zip")
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         for root, _, files in os.walk(folder):

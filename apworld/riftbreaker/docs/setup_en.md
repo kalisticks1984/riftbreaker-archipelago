@@ -17,6 +17,11 @@
 
 ## Playing
 
+The Riftbreaker player needs all of this **on the PC that runs the game**: the apworld in `custom_worlds`, and
+**The Riftbreaker Client** running. The generic Text Client connects to the slot, but it can't talk to the game, so
+research sends nothing and shows no item names. If the game shows "The Riftbreaker Client is not running", or says
+the mod and client versions differ, fix that first.
+
 1. Open the client and connect it to the server with your slot name **before starting the game**. On connecting, the
    client writes this seed's item names into the mod. The game reads them when it starts, so if the game was already
    running, restart it.

@@ -14,12 +14,16 @@
 --              grants = { {id, resource, amount}, ... }, tracker = "..." }
 
 require("lua/archipelago/ap_data.lua")
+pcall(require, "lua/archipelago/ap_version.lua")   -- AP_MOD_VERSION, written by tools/build.py
+local MOD_VERSION = AP_MOD_VERSION or "dev"
 
 local PROTOCOL        = 3
 local INBOX_PATH      = "../archipelago/inbox.lua"   -- relative to bin/, the game's working directory
 local POLL_SECONDS    = 2.0
 local RESYNC_SECONDS  = 30.0
 local MESSAGE_SECONDS = 5.0
+local WARN_SECONDS    = 30.0   -- how often a "no client" / version warning is repeated
+local STALE_SECONDS   = 10.0   -- the client rewrites the inbox every second (beat); older = client not running
 local KEY_APPLIED     = "archipelago.items_applied"
 local KEY_SESSION     = "archipelago.session"
 local KEY_DONE        = "archipelago.done."
@@ -76,7 +80,10 @@ function ap_rule:Start()
     self.status_timer = 0
     self.poll_timer = 0
     self.resync_timer = 0
-    Log("HELLO " .. PROTOCOL)
+    self.last_beat = nil
+    self.beat_age = 0
+    self.warn_timer = 0
+    Log("HELLO " .. PROTOCOL .. " " .. MOD_VERSION)
     local ok, err = pcall(function() self:Poll(true) end)
     if not ok then Log("ERROR " .. tostring(err)) end
 end
@@ -275,12 +282,45 @@ function ap_rule:ApplyItem(index, id, copy)
     Log("RECEIVED " .. index .. " " .. id)
 end
 
+-- Repeats a warning on the HUD while the client is missing or mismatched. Returns true if a problem was shown.
+function ap_rule:Warn(text)
+    self.warn_timer = self.warn_timer - POLL_SECONDS
+    if self.warn_timer <= 0 then
+        self.warn_timer = WARN_SECONDS
+        self:ShowStatus(text, 15.0)
+    end
+end
+
+local NO_CLIENT = "Archipelago (mod v%s): The Riftbreaker Client is not running. Open \"The Riftbreaker Client\" " ..
+                  "from the Archipelago Launcher (not the Text Client) and connect. No checks are sent until then."
+
 function ap_rule:ApplyInbox(full)
     local chunk = loadfile(INBOX_PATH)
-    if not chunk then return end
-    local ok, inbox = pcall(chunk)
-    if not ok or type(inbox) ~= "table" or type(inbox.items) ~= "table" then return end
+    local ok, inbox = false, nil
+    if chunk then ok, inbox = pcall(chunk) end
+    if not ok or type(inbox) ~= "table" or type(inbox.items) ~= "table" then
+        self.inbox = nil
+        self:Warn(string.format(NO_CLIENT, MOD_VERSION))
+        return
+    end
     self.inbox = inbox
+    if inbox.version ~= MOD_VERSION and MOD_VERSION ~= "dev" then
+        self.bound = false
+        self:Warn("Archipelago: the mod is v" .. MOD_VERSION .. " but the client/apworld is v" ..
+                  tostring(inbox.version or "0.4.1 or older") .. ". Install the same release of both.")
+        return
+    end
+    if inbox.beat ~= self.last_beat then
+        self.last_beat, self.beat_age = inbox.beat, 0
+    else
+        self.beat_age = self.beat_age + POLL_SECONDS
+    end
+    if self.beat_age >= STALE_SECONDS then
+        self.bound = false
+        self.connected = nil
+        self:Warn(string.format(NO_CLIENT, MOD_VERSION))
+        return
+    end
 
     local data = CampaignService:GetCampaignData()
     local session = tostring(inbox.session or "")
