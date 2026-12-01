@@ -8,6 +8,7 @@ Outputs:
   <project>/mod/scripts/research/research_tree.rt                 } "hidden" flags cleared,
   <project>/mod/scripts/research/research_tree_survival.rt        } story-critical "locked" flags kept
   <project>/mod/logic/campaigns/open/open_campaign_main.logic     open campaign's automatic biome unlock chain cut
+  <project>/mod/scripts/difficulty/difficulties.difficulty        research time factor 0, research cost 1
   <project>/mod/gui/archipelago_localizations.csv                 default "[AP]" labels (the client writes per seed)
   <project>/mod/lua/archipelago/ap_data.lua                       id tables for the mod
   <project>/apworld/riftbreaker/data.json                         everything the apworld needs
@@ -32,10 +33,12 @@ BIOMES = ["jungle", "desert", "acid", "magma", "ice", "metallic", "caverns", "sw
 SURVIVAL_MAPS = ["acid", "caverns", "desert", "ice", "jungle", "magma", "metallic", "swamp"]
 FILLERS = [("Carbonium Cache", "carbonium", 1500), ("Ironium Cache", "steel", 1500),
            ("Cobalt Cache", "cobalt", 400)]
-# Research time comes only from the "download" (research data) cost: the game pays material costs in full at once
-# (when affordable) and finishes a node when every cost is paid (decompiled ResearchSystem). Nodes that also cost
-# materials get download 0 = instant, materials vanilla. Download-only nodes (all of survival) keep vanilla download,
-# since 0 would make them free. Difficulty files are untouched (reserach_science_factor scales download only).
+# Research speed/cost use the game's own difficulty settings (decompiled DifficultyDef + ResearchSystem):
+#   reserach_science_factor ("Research time factor", +0x16c) scales only the "download" (research data) cost, the only
+#   cost that takes time; research_cost_multiplier ("Research cost", +0x188, default 1) scales material costs, which
+#   are paid in full when research starts. Factor 0 = instant research, cost 1 = normal materials.
+RESEARCH_TIME_FACTOR = "0"
+RESEARCH_COST_MULTIPLIER = "1"
 LEVEL_RE = re.compile(r"^(.*?)_lvl_?(\d+)$")
 DISPLAY_LEVEL_RE = re.compile(r"\s*[-–—]?\s*(lvl\.?|level)\s*\d+\s*$", re.I)
 BIOME_CHAIN_EDGE = re.compile(r'^[ \t]*logic_or_2 "logic_wait_1"[ \t]*\r?\n', re.M)
@@ -195,18 +198,6 @@ def parse_tree(path, strings, keep_locked):
                     if t == "requirements":
                         node["requires"] = [r[len(PREFIX):] for r in values(toks, k + 1, be, "research_name")]
                     elif t == "research_costs":
-                        dl_tok, others = None, False
-                        for c in range(k + 1, be):
-                            if toks[c][2] == "ResearchCost" and toks[c + 1][2] == "{":
-                                ce = match_brace(toks, c + 1)
-                                kv = {toks[x][2]: x + 1 for x in range(c + 2, ce) if toks[x + 1][2].startswith('"')}
-                                if "resource" in kv and "count" in kv:
-                                    if unq(toks[kv["resource"]][2]) == "download":
-                                        dl_tok = toks[kv["count"]]
-                                    elif int(unq(toks[kv["count"]][2])):
-                                        others = True
-                        if dl_tok is not None and others:   # material-costing node: research data -> 0 = instant
-                            edits.append((dl_tok[0], dl_tok[1], '"0"'))
                         node["costs"] = {r: int(c) for r, c in zip(values(toks, k + 1, be, "resource"),
                                                                    values(toks, k + 1, be, "count"))}
                     elif t == "research_awards":
@@ -347,6 +338,16 @@ def main(data_dir, project):
     ltext, n = BIOME_CHAIN_EDGE.subn("", ltext)
     assert n == 1, f"biome chain edge found {n} times"
     write(os.path.join(project, "mod", "logic", "campaigns", "open", "open_campaign_main.logic"), ltext)
+
+    # --- research settings on every difficulty: instant research, normal material cost
+    dtext = open(os.path.join(data_dir, "scripts", "difficulty", "difficulties.difficulty"),
+                 encoding="utf-8", newline="").read()
+    dtext = re.sub(r'^[ \t]*(reserach_science_factor|research_cost_multiplier)[^\n]*\n', "", dtext, flags=re.M)
+    dtext, nd = re.subn(r'(DifficultyDef\s*\{[ \t]*\r?\n)',
+                        r'\1' + f'\treserach_science_factor\t"{RESEARCH_TIME_FACTOR}"\n'
+                        f'\tresearch_cost_multiplier\t"{RESEARCH_COST_MULTIPLIER}"\n', dtext)
+    assert nd >= 5, f"only {nd} difficulties found"
+    write(os.path.join(project, "mod", "scripts", "difficulty", "difficulties.difficulty"), dtext)
 
     # --- default "[AP]" labels for every randomized research in any mode (the client overwrites per seed)
     rows, seen = [LOC_HEADER], set()

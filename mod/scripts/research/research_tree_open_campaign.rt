@@ -36,7 +36,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -103,7 +103,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2500"
 						}
 
 						ResearchCost
@@ -156,7 +156,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "7500"
 						}
 
 						ResearchCost
@@ -216,7 +216,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -269,7 +269,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -322,7 +322,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "6500"
 						}
 
 						ResearchCost
@@ -382,7 +382,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4500"
 						}
 
 						ResearchCost
@@ -442,7 +442,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "8500"
 						}
 
 						ResearchCost
@@ -502,7 +502,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "6000"
 						}
 
 						ResearchCost
@@ -555,7 +555,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3500"
 						}
 
 						ResearchCost
@@ -615,7 +615,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -700,7 +700,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -760,7 +760,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2500"
 						}
 
 						ResearchCost
@@ -813,7 +813,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "600"
 						}
 
 						ResearchCost
@@ -880,7 +880,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "15000"
 						}
 
 						ResearchCost
@@ -947,7 +947,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "7500"
 						}
 
 						ResearchCost
@@ -1007,7 +1007,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -1067,7 +1067,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4000"
 						}
 
 						ResearchCost
@@ -1127,7 +1127,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "7500"
 						}
 
 						ResearchCost
@@ -1187,7 +1187,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "500"
 						}
 
 						ResearchCost
@@ -1247,7 +1247,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -1307,7 +1307,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "750"
 						}
 
 						ResearchCost
@@ -1360,7 +1360,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -1420,7 +1420,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -1487,7 +1487,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -1547,7 +1547,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -1607,7 +1607,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -1716,7 +1716,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -1825,7 +1825,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "600"
 						}
 
 						ResearchCost
@@ -1934,7 +1934,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "500"
 						}
 
 						ResearchCost
@@ -1994,7 +1994,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -2047,7 +2047,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -2121,7 +2121,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "7000"
 						}
 
 						ResearchCost
@@ -2174,7 +2174,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "200"
 						}
 
 						ResearchCost
@@ -2227,7 +2227,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "500"
 						}
 
 						ResearchCost
@@ -2451,7 +2451,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -2504,7 +2504,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -2748,7 +2748,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -2801,7 +2801,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3500"
 						}
 
 						ResearchCost
@@ -2854,7 +2854,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "250"
 						}
 
 						ResearchCost
@@ -3013,7 +3013,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "600"
 						}
 
 						ResearchCost
@@ -3107,7 +3107,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -3167,7 +3167,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1000"
 						}
 
 						ResearchCost
@@ -3220,7 +3220,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "200"
 						}
 
 						ResearchCost
@@ -3314,7 +3314,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -3367,7 +3367,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -3427,7 +3427,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -3480,7 +3480,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "600"
 						}
 
 						ResearchCost
@@ -3533,7 +3533,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "500"
 						}
 
 						ResearchCost
@@ -3593,7 +3593,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -3653,7 +3653,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -3706,7 +3706,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "500"
 						}
 
 						ResearchCost
@@ -3759,7 +3759,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "7500"
 						}
 
 						ResearchCost
@@ -3826,7 +3826,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -3886,7 +3886,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1000"
 						}
 
 						ResearchCost
@@ -3953,7 +3953,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3500"
 						}
 
 						ResearchCost
@@ -4013,7 +4013,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -4073,7 +4073,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1000"
 						}
 
 						ResearchCost
@@ -4126,7 +4126,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -4186,7 +4186,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "450"
 						}
 
 						ResearchCost
@@ -4246,7 +4246,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -4306,7 +4306,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -4380,7 +4380,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4000"
 						}
 
 						ResearchCost
@@ -4440,7 +4440,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -4520,7 +4520,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2500"
 						}
 
 						ResearchCost
@@ -4594,7 +4594,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -4654,7 +4654,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "500"
 						}
 
 					}
@@ -4693,7 +4693,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -4753,7 +4753,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "200"
 						}
 
 						ResearchCost
@@ -4806,7 +4806,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "450"
 						}
 
 						ResearchCost
@@ -4859,7 +4859,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "600"
 						}
 
 						ResearchCost
@@ -4912,7 +4912,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "250"
 						}
 
 						ResearchCost
@@ -4979,7 +4979,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "6000"
 						}
 
 						ResearchCost
@@ -5039,7 +5039,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -5124,7 +5124,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "350"
 						}
 
 						ResearchCost
@@ -5237,7 +5237,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -5290,7 +5290,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "200"
 						}
 
 					}
@@ -5367,7 +5367,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "600"
 						}
 
 						ResearchCost
@@ -5427,7 +5427,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -5487,7 +5487,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -5533,7 +5533,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2500"
 						}
 
 						ResearchCost
@@ -5593,7 +5593,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -5653,7 +5653,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "7500"
 						}
 
 						ResearchCost
@@ -5713,7 +5713,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "600"
 						}
 
 						ResearchCost
@@ -5780,7 +5780,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 					}
@@ -5840,7 +5840,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 					}
@@ -5893,7 +5893,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1000"
 						}
 
 						ResearchCost
@@ -5953,7 +5953,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -6013,7 +6013,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "7000"
 						}
 
 						ResearchCost
@@ -6066,7 +6066,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "500"
 						}
 
 						ResearchCost
@@ -6119,7 +6119,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -6179,7 +6179,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4500"
 						}
 
 						ResearchCost
@@ -6239,7 +6239,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "200"
 						}
 
 						ResearchCost
@@ -6299,7 +6299,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1000"
 						}
 
 						ResearchCost
@@ -6393,7 +6393,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -6487,7 +6487,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1000"
 						}
 
 					}
@@ -6533,7 +6533,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "400"
 						}
 
 						ResearchCost
@@ -6593,7 +6593,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "800"
 						}
 
 						ResearchCost
@@ -6653,7 +6653,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1600"
 						}
 
 						ResearchCost
@@ -6706,7 +6706,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "400"
 						}
 
 						ResearchCost
@@ -6766,7 +6766,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "800"
 						}
 
 						ResearchCost
@@ -6826,7 +6826,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1600"
 						}
 
 						ResearchCost
@@ -6872,7 +6872,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -6932,7 +6932,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4500"
 						}
 
 						ResearchCost
@@ -6992,7 +6992,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "6500"
 						}
 
 						ResearchCost
@@ -7045,7 +7045,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -7105,7 +7105,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4500"
 						}
 
 						ResearchCost
@@ -7165,7 +7165,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "6500"
 						}
 
 						ResearchCost
@@ -7225,7 +7225,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "450"
 						}
 
 						ResearchCost
@@ -7278,7 +7278,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -7338,7 +7338,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2500"
 						}
 
 						ResearchCost
@@ -7398,7 +7398,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -7465,7 +7465,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3500"
 						}
 
 						ResearchCost
@@ -7532,7 +7532,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "10000"
 						}
 
 						ResearchCost
@@ -7592,7 +7592,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -7659,7 +7659,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -7726,7 +7726,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "7500"
 						}
 
 						ResearchCost
@@ -7795,7 +7795,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "300"
 						}
 
 					}
@@ -7841,7 +7841,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "10000"
 						}
 
 						ResearchCost
@@ -7915,7 +7915,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "10000"
 						}
 
 						ResearchCost
@@ -7982,7 +7982,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "8000"
 						}
 
 						ResearchCost
@@ -8042,7 +8042,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "10000"
 						}
 
 						ResearchCost
@@ -8109,7 +8109,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -8169,7 +8169,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4000"
 						}
 
 						ResearchCost
@@ -8229,7 +8229,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1000"
 						}
 
 						ResearchCost
@@ -8282,7 +8282,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4000"
 						}
 
 						ResearchCost
@@ -8342,7 +8342,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -8402,7 +8402,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 					}
@@ -8448,7 +8448,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -8494,7 +8494,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "300"
 						}
 
 						ResearchCost
@@ -8547,7 +8547,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "300"
 						}
 
 					}
@@ -8607,7 +8607,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2500"
 						}
 
 						ResearchCost
@@ -8674,7 +8674,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "750"
 						}
 
 					}
@@ -8720,7 +8720,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "6500"
 						}
 
 						ResearchCost
@@ -8780,7 +8780,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -8840,7 +8840,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -8900,7 +8900,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -8960,7 +8960,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "6000"
 						}
 
 						ResearchCost
@@ -9020,7 +9020,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4000"
 						}
 
 						ResearchCost
@@ -9094,7 +9094,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4500"
 						}
 
 						ResearchCost
@@ -9161,7 +9161,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4500"
 						}
 
 						ResearchCost
@@ -9221,7 +9221,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "750"
 						}
 
 						ResearchCost
@@ -9281,7 +9281,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4000"
 						}
 
 						ResearchCost
@@ -9348,7 +9348,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -9408,7 +9408,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "15000"
 						}
 
 						ResearchCost
@@ -9475,7 +9475,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "8000"
 						}
 
 						ResearchCost
@@ -9542,7 +9542,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2500"
 						}
 
 						ResearchCost
@@ -9588,7 +9588,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1250"
 						}
 
 						ResearchCost
@@ -9641,7 +9641,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "12500"
 						}
 
 						ResearchCost
@@ -9708,7 +9708,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "7000"
 						}
 
 						ResearchCost
@@ -9768,7 +9768,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3500"
 						}
 
 						ResearchCost
@@ -9828,7 +9828,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "10000"
 						}
 
 						ResearchCost
@@ -9895,7 +9895,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "8000"
 						}
 
 						ResearchCost
@@ -9962,7 +9962,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "600"
 						}
 
 						ResearchCost
@@ -10022,7 +10022,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1000"
 						}
 
 					}
@@ -10075,7 +10075,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "13500"
 						}
 
 						ResearchCost
@@ -10135,7 +10135,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "200"
 						}
 
 					}
@@ -10188,7 +10188,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2500"
 						}
 
 						ResearchCost
@@ -10248,7 +10248,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "10000"
 						}
 
 						ResearchCost
@@ -10315,7 +10315,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3500"
 						}
 
 						ResearchCost
@@ -10382,7 +10382,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -10442,7 +10442,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "6000"
 						}
 
 						ResearchCost
@@ -10509,7 +10509,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -10569,7 +10569,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -10678,7 +10678,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4000"
 						}
 
 						ResearchCost
@@ -10745,7 +10745,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1000"
 						}
 
 						ResearchCost
@@ -10791,7 +10791,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "300"
 						}
 
 						ResearchCost
@@ -10858,7 +10858,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -10918,7 +10918,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -11027,7 +11027,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "200"
 						}
 
 						ResearchCost
@@ -11087,7 +11087,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1000"
 						}
 
 						ResearchCost
@@ -11147,7 +11147,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -11221,7 +11221,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "600"
 						}
 
 					}
@@ -11294,7 +11294,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -11354,7 +11354,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "150"
 						}
 
 						ResearchCost
@@ -11414,7 +11414,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -11508,7 +11508,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -11611,7 +11611,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2500"
 						}
 
 					}
@@ -11657,7 +11657,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -11717,7 +11717,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "750"
 						}
 
 						ResearchCost
@@ -11770,7 +11770,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "300"
 						}
 
 						ResearchCost
@@ -11823,7 +11823,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2500"
 						}
 
 						ResearchCost
@@ -11883,7 +11883,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -11936,7 +11936,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "850"
 						}
 
 						ResearchCost
@@ -11996,7 +11996,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "8000"
 						}
 
 						ResearchCost
@@ -12105,7 +12105,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "500"
 						}
 
 						ResearchCost
@@ -12158,7 +12158,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1250"
 						}
 
 					}
@@ -12197,7 +12197,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "600"
 						}
 
 						ResearchCost
@@ -12243,7 +12243,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -12296,7 +12296,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "200"
 						}
 
 						ResearchCost
@@ -12430,7 +12430,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -12497,7 +12497,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1750"
 						}
 
 						ResearchCost
@@ -12557,7 +12557,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -12617,7 +12617,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4500"
 						}
 
 						ResearchCost
@@ -12663,7 +12663,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1000"
 						}
 
 						ResearchCost
@@ -12716,7 +12716,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "300"
 						}
 
 						ResearchCost
@@ -12836,7 +12836,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "200"
 						}
 
 						ResearchCost
@@ -12889,7 +12889,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "200"
 						}
 
 					}
@@ -12942,7 +12942,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "500"
 						}
 
 					}
@@ -12988,7 +12988,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "800"
 						}
 
 						ResearchCost
@@ -13048,7 +13048,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "600"
 						}
 
 					}
@@ -13101,7 +13101,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -13154,7 +13154,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -13221,7 +13221,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2500"
 						}
 
 						ResearchCost
@@ -13281,7 +13281,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4000"
 						}
 
 						ResearchCost
@@ -13341,7 +13341,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "6000"
 						}
 
 						ResearchCost
@@ -13415,7 +13415,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -13475,7 +13475,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 					}
@@ -13535,7 +13535,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4500"
 						}
 
 					}
@@ -13595,7 +13595,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "8000"
 						}
 
 						ResearchCost
@@ -13662,7 +13662,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "15000"
 						}
 
 						ResearchCost
@@ -13715,7 +13715,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1000"
 						}
 
 					}
@@ -13802,7 +13802,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 					}
@@ -13855,7 +13855,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4000"
 						}
 
 						ResearchCost
@@ -13922,7 +13922,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "8000"
 						}
 
 						ResearchCost
@@ -13989,7 +13989,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "350"
 						}
 
 						ResearchCost
@@ -14049,7 +14049,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "750"
 						}
 
 						ResearchCost
@@ -14116,7 +14116,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -14183,7 +14183,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -14236,7 +14236,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "350"
 						}
 
 						ResearchCost
@@ -14303,7 +14303,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -14370,7 +14370,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -14437,7 +14437,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "6000"
 						}
 
 						ResearchCost
@@ -14490,7 +14490,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "200"
 						}
 
 						ResearchCost
@@ -14591,7 +14591,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -14651,7 +14651,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "750"
 						}
 
 						ResearchCost
@@ -14718,7 +14718,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -14771,7 +14771,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "300"
 						}
 
 						ResearchCost
@@ -14831,7 +14831,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -14891,7 +14891,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4000"
 						}
 
 						ResearchCost
@@ -14958,7 +14958,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "10000"
 						}
 
 						ResearchCost
@@ -15025,7 +15025,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "300"
 						}
 
 					}
@@ -15085,7 +15085,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 					}
@@ -15145,7 +15145,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4000"
 						}
 
 						ResearchCost
@@ -15212,7 +15212,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "10000"
 						}
 
 						ResearchCost
@@ -15258,7 +15258,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "500"
 						}
 
 						ResearchCost
@@ -15318,7 +15318,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -15378,7 +15378,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -15445,7 +15445,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -15498,7 +15498,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "500"
 						}
 
 						ResearchCost
@@ -15592,7 +15592,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -15652,7 +15652,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4000"
 						}
 
 						ResearchCost
@@ -15719,7 +15719,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "8000"
 						}
 
 						ResearchCost
@@ -15772,7 +15772,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1000"
 						}
 
 						ResearchCost
@@ -15859,7 +15859,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -15912,7 +15912,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4000"
 						}
 
 						ResearchCost
@@ -15979,7 +15979,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "8000"
 						}
 
 						ResearchCost
@@ -16039,7 +16039,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "300"
 						}
 
 						ResearchCost
@@ -16126,7 +16126,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -16179,7 +16179,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -16246,7 +16246,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "6000"
 						}
 
 						ResearchCost
@@ -16313,7 +16313,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "500"
 						}
 
 						ResearchCost
@@ -16373,7 +16373,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "750"
 						}
 
 						ResearchCost
@@ -16433,7 +16433,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1750"
 						}
 
 						ResearchCost
@@ -16500,7 +16500,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2500"
 						}
 
 						ResearchCost
@@ -16560,7 +16560,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "500"
 						}
 
 					}
@@ -16613,7 +16613,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1000"
 						}
 
 					}
@@ -16666,7 +16666,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -16726,7 +16726,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -16779,7 +16779,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "500"
 						}
 
 						ResearchCost
@@ -16832,7 +16832,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -16885,7 +16885,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -16952,7 +16952,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -17005,7 +17005,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "500"
 						}
 
 						ResearchCost
@@ -17058,7 +17058,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -17111,7 +17111,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "5000"
 						}
 
 						ResearchCost
@@ -17178,7 +17178,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "10000"
 						}
 
 						ResearchCost
@@ -17245,7 +17245,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "500"
 						}
 
 					}
@@ -17298,7 +17298,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 					}
@@ -17351,7 +17351,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4000"
 						}
 
 						ResearchCost
@@ -17411,7 +17411,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "8000"
 						}
 
 						ResearchCost
@@ -17471,7 +17471,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "750"
 						}
 
 						ResearchCost
@@ -17538,7 +17538,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -17605,7 +17605,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -17672,7 +17672,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "6000"
 						}
 
 						ResearchCost
@@ -17725,7 +17725,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "750"
 						}
 
 						ResearchCost
@@ -17785,7 +17785,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1500"
 						}
 
 						ResearchCost
@@ -17852,7 +17852,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "3000"
 						}
 
 						ResearchCost
@@ -17919,7 +17919,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "6000"
 						}
 
 						ResearchCost
@@ -17986,7 +17986,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "1000"
 						}
 
 						ResearchCost
@@ -18039,7 +18039,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "2000"
 						}
 
 						ResearchCost
@@ -18099,7 +18099,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "4000"
 						}
 
 						ResearchCost
@@ -20841,7 +20841,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "16000"
 						}
 
 						ResearchCost
@@ -29627,7 +29627,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "10000"
 						}
 
 						ResearchCost
@@ -29687,7 +29687,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "25000"
 						}
 
 						ResearchCost
@@ -29772,7 +29772,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "25000"
 						}
 
 						ResearchCost
@@ -29832,7 +29832,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "25000"
 						}
 
 						ResearchCost
@@ -29892,7 +29892,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "25000"
 						}
 
 						ResearchCost
@@ -29945,7 +29945,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "150000"
 						}
 
 						ResearchCost
@@ -30030,7 +30030,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "150000"
 						}
 
 						ResearchCost
@@ -30090,7 +30090,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "150000"
 						}
 
 						ResearchCost
@@ -30150,7 +30150,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "150000"
 						}
 
 						ResearchCost
@@ -30210,7 +30210,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "150000"
 						}
 
 						ResearchCost
@@ -30270,7 +30270,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "150000"
 						}
 
 						ResearchCost
@@ -30355,7 +30355,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "150000"
 						}
 
 						ResearchCost
@@ -30415,7 +30415,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "150000"
 						}
 
 						ResearchCost
@@ -30475,7 +30475,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "150000"
 						}
 
 						ResearchCost
@@ -30535,7 +30535,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "150000"
 						}
 
 						ResearchCost
@@ -30616,7 +30616,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "300000"
 						}
 
 						ResearchCost
@@ -30690,7 +30690,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "150000"
 						}
 
 						ResearchCost
@@ -30775,7 +30775,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "150000"
 						}
 
 						ResearchCost
@@ -30835,7 +30835,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "150000"
 						}
 
 						ResearchCost
@@ -30895,7 +30895,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "150000"
 						}
 
 						ResearchCost
@@ -30955,7 +30955,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "150000"
 						}
 
 						ResearchCost
@@ -31022,7 +31022,7 @@ Research
 						{
 							amount "0"
 							resource "download"
-							count "0"
+							count "300000"
 						}
 
 						ResearchCost

@@ -10,7 +10,8 @@
 --     RECEIVED <index> <item id>
 --     EL_DEPOSIT <seq> <resource> <amount> / EL_WITHDRAW <seq> <resource> <amount>   Energy Link requests
 --   Client -> game: <game>/archipelago/inbox.lua (polled with loadfile)
---     return { session, connected, player, mode, survival_map, energy_link, energy, items = {...}, labels = {...},
+--     return { session, connected, player, version, beat,
+--              mode, survival_map, energy_link, energy, items = {...}, labels = {...},
 --              grants = { {id, resource, amount}, ... }, tracker = "..." }
 
 require("lua/archipelago/ap_data.lua")

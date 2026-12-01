@@ -67,8 +67,8 @@ and every player needs the mod installed.
   - `ap_tracker`: progress on each kind of check, and how many are in logic.
   - `ap_research`
   - `ap_hub`: places a free Communications Hub for testing. Research only unlocks while you own one.
-- **Research speed:** in the open and story campaigns, research finishes instantly once you pay its full, normal
-  material cost. Survival research costs only research data, so it keeps its normal speed.
+- **Research:** instant, at the normal material cost. The mod sets the game's own difficulty settings: "Research
+  time factor" 0 and "Research cost" 1. Survival research costs only research data, so it is also free.
 
 ## Client
 
