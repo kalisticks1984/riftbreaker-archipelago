@@ -2,7 +2,7 @@
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"custom"
 	icon											"gui/menu/difficulty_custom"
 	localization									"gui/menu/difficulty/name_custom"
@@ -32,7 +32,7 @@ DifficultyDef
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"random"
 	icon											"gui/menu/difficulty_random"
 		
@@ -64,7 +64,7 @@ DifficultyDef
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"sandbox"
 	icon											"gui/menu/difficulty_sandbox"
 		
@@ -92,7 +92,7 @@ DifficultyDef
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"easy"
 	icon											"gui/menu/difficulty_easy"
 		
@@ -123,7 +123,7 @@ DifficultyDef
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"normal"
 	icon											"gui/menu/difficulty_normal"
 		
@@ -153,7 +153,7 @@ DifficultyDef
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"hard"
 	icon											"gui/menu/difficulty_hard"
 		
@@ -183,7 +183,7 @@ DifficultyDef
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"brutal"
 	icon											"gui/menu/difficulty_brutal"
 		
@@ -216,7 +216,7 @@ DifficultyDef
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"coop_normal"
 	icon											"gui/menu/difficulty_normal"
 		
@@ -266,7 +266,7 @@ DifficultyDef
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"coop_hard"
 	icon											"gui/menu/difficulty_hard"
 		
@@ -318,7 +318,7 @@ DifficultyDef
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"coop_brutal"
 	icon											"gui/menu/difficulty_brutal"
 	localization									"gui/menu/difficulty/name_coop_brutal"
@@ -369,7 +369,7 @@ DifficultyDef
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"coop_easy"
 	icon											"gui/menu/difficulty_easy"
 		
@@ -418,7 +418,7 @@ DifficultyDef
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"coop_custom"
 	icon											"gui/menu/difficulty_custom"
 		
@@ -463,7 +463,7 @@ DifficultyDef
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"coop_campaign_normal"
 	icon											"gui/menu/difficulty_normal"
 		
@@ -506,7 +506,7 @@ DifficultyDef
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"coop_campaign_hard"
 	icon											"gui/menu/difficulty_hard"
 		
@@ -548,7 +548,7 @@ DifficultyDef
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"coop_campaign_brutal"
 	icon											"gui/menu/difficulty_brutal"
 		
@@ -590,7 +590,7 @@ DifficultyDef
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"coop_campaign_easy"
 	icon											"gui/menu/difficulty_easy"
 		
@@ -632,7 +632,7 @@ DifficultyDef
 DifficultyDef
 {
 	reserach_science_factor	"0"
-	research_cost_multiplier	"1"
+	research_cost_multiplier	"0.25"
 	name											"coop_campaign_custom"
 	icon											"gui/menu/difficulty_custom"
 		

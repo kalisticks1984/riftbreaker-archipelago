@@ -8,7 +8,7 @@ Outputs:
   <project>/mod/scripts/research/research_tree.rt                 } "hidden" flags cleared,
   <project>/mod/scripts/research/research_tree_survival.rt        } story-critical "locked" flags kept
   <project>/mod/logic/campaigns/open/open_campaign_main.logic     open campaign's automatic biome unlock chain cut
-  <project>/mod/scripts/difficulty/difficulties.difficulty        research time factor 0, research cost 1
+  <project>/mod/scripts/difficulty/difficulties.difficulty        research time factor 0, research cost 0.25
   <project>/mod/gui/archipelago_localizations.csv                 default "[AP]" labels (the client writes per seed)
   <project>/mod/lua/archipelago/ap_data.lua                       id tables for the mod
   <project>/apworld/riftbreaker/data.json                         everything the apworld needs
@@ -36,9 +36,9 @@ FILLERS = [("Carbonium Cache", "carbonium", 1500), ("Ironium Cache", "steel", 15
 # Research speed/cost use the game's own difficulty settings (decompiled DifficultyDef + ResearchSystem):
 #   reserach_science_factor ("Research time factor", +0x16c) scales only the "download" (research data) cost, the only
 #   cost that takes time; research_cost_multiplier ("Research cost", +0x188, default 1) scales material costs, which
-#   are paid in full when research starts. Factor 0 = instant research, cost 1 = normal materials.
+#   are paid in full when research starts. Factor 0 = instant research, cost 0.25 = a quarter of the normal materials.
 RESEARCH_TIME_FACTOR = "0"
-RESEARCH_COST_MULTIPLIER = "1"
+RESEARCH_COST_MULTIPLIER = "0.25"
 LEVEL_RE = re.compile(r"^(.*?)_lvl_?(\d+)$")
 DISPLAY_LEVEL_RE = re.compile(r"\s*[-–—]?\s*(lvl\.?|level)\s*\d+\s*$", re.I)
 BIOME_CHAIN_EDGE = re.compile(r'^[ \t]*logic_or_2 "logic_wait_1"[ \t]*\r?\n', re.M)
